@@ -276,10 +276,10 @@ test.describe('IT3040 Assignment 1 - SwiftTranslator', () => {
       await inputLocator.clear();
 
       // 2. Type with a tiny delay to mimic real user (helps site register input)
-      await inputLocator.pressSequentially(data.input, { delay: 50 });
+      await inputLocator.pressSequentially(data.input, { delay: 100 });
 
       // 3. WAIT: 3 seconds is usually enough
-      await page.waitForTimeout(3000); 
+      await page.waitForTimeout(5000); 
 
       // 4. Get Actual Output
       const actualOutput = await outputLocator.innerText();
