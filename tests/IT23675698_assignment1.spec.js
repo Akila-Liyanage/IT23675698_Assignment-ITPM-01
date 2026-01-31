@@ -5,8 +5,8 @@ const testCases = [
   // --- POSITIVE SCENARIOS ---
   {
     id: 'Pos_Fun_01',
-    input: 'malli boxing gahanava.',
-    expected: 'මල්ලි boxing ගහනව.', // Adjusted expected slightly to match common phonetic output
+    input: 'malli boxing gahanavaa.',
+    expected: 'මල්ලි boxing ගහනවා.',
     description: 'Convert a simple present tense sentence', 
     type: 'Positive'
   },
